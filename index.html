@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ColorJoy Kids – Privacy Policy</title>
+<meta name="description" content="Privacy policy for ColorJoy Kids, a kids’ coloring and drawing app. No accounts, no ads, no tracking. Your art stays on your phone.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='30' fill='%23D6204F'/%3E%3Cellipse cx='50' cy='55' rx='33' ry='28' fill='white'/%3E%3Ccircle cx='34' cy='45' r='6' fill='%23FFC20E'/%3E%3Ccircle cx='50' cy='38' r='6' fill='%2300AEEF'/%3E%3Ccircle cx='66' cy='45' r='6' fill='%237BD389'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --pink: #D6204F;
+  --blue: #00AEEF;
+  --yellow: #FFC20E;
+  --green: #7BD389;
+  --purple: #8E6CEF;
+  --ink: #2B2140;
+  --ink-soft: #5A4E70;
+  --bg: #F3EAFE;
+  --card: #E6D6FB;
+  --paper: #FFFFFF;
+  --link: #B01A41;
+  --font: "Quicksand", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --pink: #FF6B93;
+    --ink: #F3EAFE;
+    --ink-soft: #C9BEE0;
+    --bg: #1B1429;
+    --card: #2B2140;
+    --paper: #241B36;
+    --link: #FF8FAE;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--bg);
+  padding: env(safe-area-inset-top, 0) env(safe-area-inset-right, 0) env(safe-area-inset-bottom, 0) env(safe-area-inset-left, 0);
+}
+a { color: var(--link); font-weight: 700; text-underline-offset: 3px; }
+a:focus-visible, .toc a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.hero { padding: 40px 0 8px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand svg { width: 64px; height: 64px; flex: none; }
+.brand b { display: block; font-size: 1.6rem; line-height: 1.1; color: var(--pink); font-weight: 700; }
+.brand span { display: block; font-size: .95rem; color: var(--ink-soft); font-weight: 600; }
+h1 {
+  font-size: clamp(2rem, 6.5vw, 3rem);
+  line-height: 1.12;
+  margin: 28px 0 10px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.updated { margin: 0; color: var(--ink-soft); font-weight: 600; font-size: .95rem; }
+
+/* The one memorable element: the paint-dot summary */
+.summary {
+  margin: 28px 0 8px;
+  padding: 22px 22px 8px;
+  background: var(--card);
+  border-radius: 28px;
+}
+.summary h2 { margin: 0 0 6px; font-size: 1.2rem; }
+.summary ul { list-style: none; margin: 0; padding: 0; }
+.summary li { position: relative; padding: 10px 0 10px 38px; }
+.summary li::before {
+  content: "";
+  position: absolute; left: 0; top: 15px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--dot, var(--pink));
+}
+.summary li:nth-child(1) { --dot: var(--yellow); }
+.summary li:nth-child(2) { --dot: var(--blue); }
+.summary li:nth-child(3) { --dot: var(--green); }
+.summary li:nth-child(4) { --dot: var(--purple); }
+.summary strong { font-weight: 700; }
+
+/* Contents */
+.toc { margin: 28px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a {
+  display: inline-block; padding: 6px 14px; border-radius: 999px;
+  background: var(--card); color: var(--ink); text-decoration: none; font-size: .9rem; font-weight: 700;
+}
+.toc a:hover { background: var(--pink); color: #fff; }
+
+/* Sections */
+main { padding-bottom: 24px; }
+section { margin-top: 44px; scroll-margin-top: 20px; }
+h2 {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 1.35rem; line-height: 1.3; margin: 0 0 12px; font-weight: 700;
+}
+h2::before {
+  content: ""; flex: none; width: 16px; height: 16px; border-radius: 50%;
+  background: var(--dot, var(--pink));
+}
+section:nth-of-type(5n+1) { --dot: var(--pink); }
+section:nth-of-type(5n+2) { --dot: var(--blue); }
+section:nth-of-type(5n+3) { --dot: var(--yellow); }
+section:nth-of-type(5n+4) { --dot: var(--green); }
+section:nth-of-type(5n+5) { --dot: var(--purple); }
+p { margin: 0 0 14px; }
+section ul { margin: 0 0 14px; padding-left: 22px; }
+section li { margin-bottom: 6px; }
+section li::marker { color: var(--pink); }
+
+.note {
+  background: var(--paper);
+  border: 3px solid var(--card);
+  border-radius: 22px;
+  padding: 14px 18px;
+  margin: 0 0 14px;
+}
+.note p:last-child { margin-bottom: 0; }
+
+/* Footer */
+footer { margin-top: 56px; background: var(--card); border-radius: 28px 28px 0 0; padding: 28px 0 36px; }
+footer p { margin: 0 0 6px; }
+.site {
+  display: inline-block; margin-top: 8px; padding: 12px 22px; border-radius: 999px;
+  background: var(--pink); color: #fff; text-decoration: none; font-weight: 700;
+}
+.site:hover { filter: brightness(1.08); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .site { color: #2B2140; } }
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="brand">
+    <svg viewBox="0 0 100 100" role="img" aria-label="ColorJoy logo: a smiling paint palette">
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FF6B93"/>
+          <stop offset="1" stop-color="#D6204F"/>
+        </linearGradient>
+        <mask id="pm">
+          <rect width="100" height="100" fill="#000"/>
+          <ellipse cx="50" cy="55" rx="33" ry="28" fill="#fff"/>
+          <ellipse cx="72" cy="72" rx="6.5" ry="5" fill="#000"/>
+        </mask>
+      </defs>
+      <rect width="100" height="100" rx="30" fill="url(#lg)"/>
+      <rect width="100" height="100" fill="#fff" mask="url(#pm)"/>
+      <circle cx="34" cy="45" r="6" fill="#FFC20E"/>
+      <circle cx="50" cy="38" r="6" fill="#00AEEF"/>
+      <circle cx="66" cy="45" r="6" fill="#7BD389"/>
+      <circle cx="42" cy="60" r="3" fill="#2B2140"/>
+      <circle cx="56" cy="60" r="3" fill="#2B2140"/>
+      <path d="M40 65 Q49 74 58 65" fill="none" stroke="#2B2140" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="80,8 84,17 94,18 87,25 89,35 80,30 71,35 73,25 66,18 76,17" fill="#FFC20E" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <b>ColorJoy</b>
+      <span>Kids · Learning Made Fun</span>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: November 26, 2026</p>
+
+  <div class="summary" role="note" aria-labelledby="short">
+    <h2 id="short" style="display:block">The short version</h2>
+    <ul>
+      <li><strong>Your art stays on your phone.</strong> Drawings, names and settings are saved only on this device.</li>
+      <li><strong>No accounts, no ads, no tracking.</strong> We don’t run analytics or show advertising.</li>
+      <li><strong>We collect no personal information.</strong> Nothing about your child is sent to us.</li>
+      <li><strong>Grown-ups are in charge.</strong> Sharing, backups and settings sit behind a parent gate.</li>
+    </ul>
+  </div>
+
+  <ul class="toc" aria-label="Contents">
+    <li><a href="#who">Who we are</a></li>
+    <li><a href="#stored">Saved on your phone</a></li>
+    <li><a href="#not">What we don’t collect</a></li>
+    <li><a href="#internet">Internet use</a></li>
+    <li><a href="#sharing">Sharing &amp; backups</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#control">Your control</a></li>
+    <li><a href="#changes">Changes</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+
+<main class="wrap">
+
+  <section id="who">
+    <h2>Who we are</h2>
+    <p>ColorJoy Kids (“the app”) is a coloring and drawing app for children, made and published by <a href="https://honexio.tech">honexio.tech</a>. This policy explains what the app does with information, in plain words.</p>
+  </section>
+
+  <section id="stored">
+    <h2>What is saved on your phone</h2>
+    <p>To work properly, the app keeps the following in its private storage on your device:</p>
+    <ul>
+      <li>Your artworks: colors, brush strokes, stickers and backgrounds.</li>
+      <li>The artist name a grown-up types in during setup. This is optional, and a nickname works fine.</li>
+      <li>App settings, such as sound and vibration.</li>
+      <li>Progress: stars, trophies, your daily streak, favorite pages and custom colors.</li>
+    </ul>
+    <p>This information never leaves the device unless a grown-up chooses to share it (see “Sharing &amp; backups”). We cannot see it, and we do not have a copy.</p>
+  </section>
+
+  <section id="not">
+    <h2>What we don’t collect</h2>
+    <p>The app does not:</p>
+    <ul>
+      <li>ask for an account, a login or a password;</li>
+      <li>collect real names, addresses, phone numbers, email addresses or birthdays;</li>
+      <li>use your location, contacts, camera, microphone or photo library;</li>
+      <li>include advertising, ad networks or in-app chat;</li>
+      <li>use analytics, crash trackers or any tool that follows what children do;</li>
+      <li>sell or rent information to anyone.</li>
+    </ul>
+  </section>
+
+  <section id="internet">
+    <h2>Internet use</h2>
+    <p>The app works offline for drawing and saving. It uses the internet only the first time it runs, to download free sticker graphics and the app’s font, and then keeps them on the device.</p>
+    <div class="note">
+      <p>These downloads come from public services (a content delivery network for the sticker images and Google Fonts for the typeface). Like any web request, they can reveal a device’s IP address and basic technical details to those services. The app sends them no names, drawings or other personal data, and we don’t receive any of it.</p>
+    </div>
+    <p>The sticker graphics are Twemoji, licensed under CC-BY 4.0. Full credits are inside the app, in the Parent Dashboard.</p>
+  </section>
+
+  <section id="sharing">
+    <h2>Sharing and backups</h2>
+    <p>Sharing is always a choice made by a grown-up. After solving the parent gate, you can export a picture as a PNG or save a backup file of all artwork. These open your phone’s normal share menu, and the file goes only where you send it, such as a messaging app, cloud drive or printer. We do not receive it.</p>
+    <p>Depending on your device settings, Android may also include app data in its own system backup to your Google account. That is controlled by your device and your account, not by this app.</p>
+  </section>
+
+  <section id="children">
+    <h2>Children’s privacy</h2>
+    <p>ColorJoy Kids is designed for children. We do not knowingly collect personal information from anyone, including children under 13. The app has no social features, no outside links for kids to tap, and no purchases. Settings, sharing and deleting data are protected by a parent gate that asks a simple math question.</p>
+    <p>We suggest using a nickname instead of a real name for the artist name.</p>
+  </section>
+
+  <section id="control">
+    <h2>Your control</h2>
+    <ul>
+      <li>Delete one picture from the Gallery with its trash button.</li>
+      <li>Delete everything with <strong>Delete ALL Artwork</strong> in the Parent Dashboard.</li>
+      <li>Uninstall the app to remove all of its saved data from the device.</li>
+    </ul>
+    <p>Since the information lives only on your device, you already hold all of it.</p>
+  </section>
+
+  <section id="changes">
+    <h2>Changes to this policy</h2>
+    <p>If the app changes in a way that affects privacy, we will update this page and the date at the top. If the changes are significant, we will also say so in the app’s update notes.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app? Visit our website:</p>
+    <p><a href="https://honexio.tech">honexio.tech</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>ColorJoy Kids</strong></p>
+    <p>Your art stays on your phone.</p>
+    <a class="site" href="https://honexio.tech">Visit honexio.tech</a>
+  </div>
+</footer>
+
+</body>
+</html>
